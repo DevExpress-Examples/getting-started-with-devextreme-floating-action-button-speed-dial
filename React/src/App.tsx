@@ -1,6 +1,6 @@
 import { useCallback } from 'react';
 import './App.css';
-import 'devextreme/dist/css/dx.material.blue.light.compact.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.compact.css';
 import SpeedDialAction from 'devextreme-react/speed-dial-action';
 import type { SpeedDialActionTypes } from 'devextreme-react/speed-dial-action';
 import config from 'devextreme/core/config';
